@@ -1,4 +1,5 @@
 package	version	target_path	bytes	sha256
+jimtcl	0.81	buildroot/buildroot-202205/dl/jimtcl/jimtcl-0.81.tar.gz	3977705	ab7eb3680ba0d16f4a9eb1e05b7fcbb7d23438e25185462c55cd032a1954a985
 libmbim	1.26.2	buildroot/buildroot-202205/dl/libmbim/libmbim-1.26.2.tar.gz	241081	c12e61ea462fca40ddba2a8e1e401242d4f13827944369fad27ff70936b1e09d
 libqmi	1.30.4	buildroot/buildroot-202205/dl/libqmi/libqmi-1.30.4.tar.gz	4363960	82ddd3f77c602b1e0c11d3e41d0563ede11f95036ebfcf929bc89157b13928e6
 libubox	d716ac4bc4236031d4c3cc1ed362b502e20e3787	buildroot/buildroot-202205/dl/libubox/libubox-d716ac4bc4236031d4c3cc1ed362b502e20e3787-br1.tar.gz	89777	54f65299439dab4be8f203588bcefd9b60052ae87d12c6d012f6278a2a111b4e

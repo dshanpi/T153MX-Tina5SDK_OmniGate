@@ -11,7 +11,7 @@
 - TF 卡轮询检测、热插拔自动挂载/卸载以及 MMC 空卡轮询日志降噪；
 - 板载音频上电默认配置、三路 LED 控制与流水灯启动模式；
 - USB1 Host、双 4G 相关用户态软件包、G2D/LVGL 加速和 64 MiB CMA；
-- 4G 软件栈所需的 8 个 Buildroot 源码归档，可在无法访问 GitHub 等站点时离线命中；
+- 4G 软件栈所需的 9 个 Buildroot 源码归档，可在无法访问 GitHub 等站点时离线命中；
 - Linux MIPI DSI 显示与触摸配置（`lv_drv_conf.h` 默认 `/dev/input/event1`）。U-Boot 显示驱动配置保留，但启动 Logo 默认关闭；
 - A7 Linux + RISC-V E907 异构 AMP Shell 开箱支持：启用 `BR2_PACKAGE_AMP_SHELL=y`，包含 `amp_shell` 运行时 Auto-Free / 标准 RPMsg IOCTL 自动回退、E907 `multi_console/shell.c` 多分段输出循环修复、板端 `omnigate-amp` 工具与对应验证版 `amp_rv0.bin`。
 
@@ -105,15 +105,15 @@ t153mx-ominigate-v1/
 - libmbim 1.26.2、libqmi 1.30.4、ModemManager 1.18.6；
 - libubox、uqmi；
 - pppd 2.4.9；
-- usb-modeswitch 2.6.1、usb-modeswitch-data 20191128。
+- usb-modeswitch 2.6.1、usb-modeswitch-data 20191128、jimtcl 0.81（`usb_modeswitch` 依赖）。
 
-因此这些包不会再访问 GitHub、GitLab、OpenWrt Git 或上游下载站。应用脚本会自动检查八个归档的 SHA-256；也可单独运行：
+因此这些包不会再访问 GitHub、GitLab、OpenWrt Git 或上游下载站。应用脚本会自动检查九个归档的 SHA-256；也可单独运行：
 
 ```sh
 /path/to/T153MX-Tina5SDK_OmniGate/scripts/verify_offline_sources.sh /path/to/TinaSDK
 ```
 
-这里保证的是本方案新增的八个 4G 源码包可离线使用；如果基础 SDK 本身缺少其他通用依赖缓存，Buildroot 仍可能为那些非 4G 新增项发起下载。
+这里保证的是本方案新增的九个 4G 源码包可离线使用；如果基础 SDK 本身缺少其他通用依赖缓存，Buildroot 仍可能为那些非 4G 新增项发起下载。
 
 ### 3. （可选）清理已被替换的旧固件
 

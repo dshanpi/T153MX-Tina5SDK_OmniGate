@@ -13,6 +13,7 @@ SYNC	bsp/drivers/net/wireless/aic8800/aic8800_fdrv/aicwf_tcp_ack.c
 SYNC	bsp/drivers/net/wireless/aic8800/aic8800_fdrv/rwnx_main.c
 SYNC	bsp/drivers/net/wireless/aic8800/aic8800_fdrv/rwnx_platform.c
 SYNC	buildroot/buildroot-202205/configs/sun8iw22p1_t153_mmc_defconfig
+SYNC	buildroot/buildroot-202205/dl/jimtcl/jimtcl-0.81.tar.gz
 SYNC	buildroot/buildroot-202205/dl/libmbim/libmbim-1.26.2.tar.gz
 SYNC	buildroot/buildroot-202205/dl/libqmi/libqmi-1.30.4.tar.gz
 SYNC	buildroot/buildroot-202205/dl/libubox/libubox-d716ac4bc4236031d4c3cc1ed362b502e20e3787-br1.tar.gz
