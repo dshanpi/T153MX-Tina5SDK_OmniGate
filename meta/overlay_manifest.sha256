@@ -11,7 +11,7 @@ b354fb4d93f4411f8a050a68dacbcb19c38deee0909dba33a6e5aec090fd57ab  ./bsp/drivers/
 6c33850b18a50a1d81ac349dc20e05a216e63a6fea5f271856ad3fce25ff4d8c  ./bsp/drivers/net/wireless/aic8800/aic8800_fdrv/aicwf_tcp_ack.c
 95d4fc091db1ebfd5397d2d5394901d3512fa19bdf857be82faa1693d1cda00b  ./bsp/drivers/net/wireless/aic8800/aic8800_fdrv/rwnx_main.c
 fe29804afd2269fa5e8f888b43b190f0a56380a8b3c230d3318d818d8e32f738  ./bsp/drivers/net/wireless/aic8800/aic8800_fdrv/rwnx_platform.c
-91fe052b31705ef25ac5d4d9bf6e6e613ab20d8ee004e4788a364236f3a0c631  ./buildroot/buildroot-202205/configs/sun8iw22p1_t153_mmc_defconfig
+7427ab684f7303d47e0d0cb6e9413436cca234e90b43c8dceace1e1b6bc85be4  ./buildroot/buildroot-202205/configs/sun8iw22p1_t153_mmc_defconfig
 c12e61ea462fca40ddba2a8e1e401242d4f13827944369fad27ff70936b1e09d  ./buildroot/buildroot-202205/dl/libmbim/libmbim-1.26.2.tar.gz
 82ddd3f77c602b1e0c11d3e41d0563ede11f95036ebfcf929bc89157b13928e6  ./buildroot/buildroot-202205/dl/libqmi/libqmi-1.30.4.tar.gz
 54f65299439dab4be8f203588bcefd9b60052ae87d12c6d012f6278a2a111b4e  ./buildroot/buildroot-202205/dl/libubox/libubox-d716ac4bc4236031d4c3cc1ed362b502e20e3787-br1.tar.gz
@@ -21,7 +21,7 @@ aae6a72791da8f58012303ba3bfeeb613e74597cbebfb9e7c2d9125e6f256799  ./buildroot/bu
 5195d9e136e52f658f19e9f93e4f982b1b67bffac197d0a455cd8c2cd245fa34  ./buildroot/buildroot-202205/dl/usb_modeswitch/usb-modeswitch-2.6.1.tar.bz2
 3f039b60791c21c7cb15c7986cac89650f076dc274798fa242231b910785eaf9  ./buildroot/buildroot-202205/dl/usb_modeswitch_data/usb-modeswitch-data-20191128.tar.bz2
 5e89d12e25a4a37cedf90eac30f8497ca1425c4654bfdf9d7b367315f3cf5d28  ./buildroot/buildroot-202205/package/bluez-alsa/bluez-alsa.mk
-3d5967c81539ff93e881fd93947f0910315b5e46533d54dd97eea1e01979e5ae  ./device/config/chips/t153/bin/amp_rv0.bin
+f5d2d399f0cfeda2f5353962e46b5a3d043665e3c8f7ce80b9c3445583b0fe27  ./device/config/chips/t153/bin/amp_rv0.bin
 54dd145478d33fe716b73f994f57c636deedaad5680823eea7524d3d82abf934  ./device/config/chips/t153/bin/u-boot-dtb.fex
 5b3bab4edf984c528873e6ebdfaf87fafebc2b45e93bb0428705ba82b4dcbfb3  ./device/config/chips/t153/bin/u-boot-nodtb.fex
 f6598cdbb5312814dd59684f99d89a0b3fe4ec77bbaca11273aff2d14f5d9767  ./device/config/chips/t153/boot-resource/boot-resource/bootlogo.bmp
@@ -43,6 +43,7 @@ ada427a5a476cee42df5f80e5990a3858eb3fc0725128bb3a233e24d21c54007  ./device/confi
 81021f07d1ea580e886e90ed218be21322bbc7ea1ea4ec833ce5d9246c0d60b6  ./device/config/chips/t153/configs/omnigate/buildroot/overlay/etc/udev/rules.d/99-tfcard-hotplug.rules
 74eb87498514030096815c2b974a3c2995ec42d607bf90b9f6ef1ec7d9398627  ./device/config/chips/t153/configs/omnigate/buildroot/overlay/usr/bin/bt-speaker
 0f3f7492a95b210a1d4ae1cafb949b6077f7879a80483add38e0859959b8dfa3  ./device/config/chips/t153/configs/omnigate/buildroot/overlay/usr/bin/ledctl
+b7dcf955badb0875d65f68ea38732c8a9a11cf6f26f45e3b9d49378947e91ba1  ./device/config/chips/t153/configs/omnigate/buildroot/overlay/usr/bin/omnigate-amp
 e1ef5e9c77a73c4bad52498ccb0682067ac7dc06e627caff8f9858493de910d8  ./device/config/chips/t153/configs/omnigate/buildroot/overlay/usr/bin/tfcard-hotplug
 0043bed25e232825f552c00698f7c51911fcbb06be4d38b063e01bd0ff2404b9  ./device/config/chips/t153/configs/omnigate/buildroot/swupdate/sw-description-ab-emmc
 0dfbdcd09849c9b47f24897a2bcae173f4ec89a540ea08295ed9e21cd94d85ac  ./device/config/chips/t153/configs/omnigate/buildroot/swupdate/sw-subimgs-ab-emmc.cfg
@@ -65,12 +66,15 @@ cfac6c6158a4273ab90f95ec4e7a35fead2ac07cfa8e707d6c402521254a3cf1  ./device/confi
 46bc5e62b78b13c4ca4bf010a286bec614a01acd24645323d7dd64f1c91644a5  ./device/config/chips/t153/configs/omnigate/sys_config.fex
 c49a1d7e0e38f2c3eb7ff31592552115d58f67245d3c81f742b77506f1749b8f  ./device/config/chips/t153/configs/omnigate/sys_partition.fex
 0cc16d24409c68c72a7454915c3cbdc5189bf317ff0ff94d104457a29c9a9472  ./device/config/chips/t153/configs/omnigate/uboot-board.dts
+a424548aaf2941845783f5b0928fc92f16b8e8be3bef15ffd4abb9524fa253f8  ./platform/allwinner/system/amp_shell/files/rawdev/rpmsg.c
 3108517dc4d783788a33b2c467309afe2159d46284e65c52cf21d5ec6b8dbcc5  ./platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/aic_userconfig_8800d80.txt
 05685bf3a8e0dc3a88c27ad5359e3df27dd0f61c3206e7b7aa1f0746ec61bfbf  ./platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/fmacfw_8800d80_u02.bin
 a526cbd02fcdc495f049f3ad6b5933cb08cd984b16790c716a060d582fee1a56  ./platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/fw_adid_8800d80_u02.bin
 64dd99b1fa68224fac9ba5a80d45bcca9acb09d0ba6565005183dad9a17f4d20  ./platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/fw_patch_8800d80_u02.bin
 3939d564b173321e9c5f1e3878cff956b17c6184520aad33656ee79db36a09d3  ./platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/fw_patch_table_8800d80_u02.bin
 fe724844a6af60067aeaffa000f125a3e128990064793dd537df7a5a6530362e  ./platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/lmacfw_rf_8800d80_u02.bin
+3174b0b20a87cd5c747c69e97a0b7f790fe4e9e11ab5b9243671fd4ab3cf5833  ./platform/thirdparty/gui/lvgl-8/lv_examples/src/lv_drv_conf.h
+1ac599cf7544c650cde15fe64b06fe43bbef04b1f91d4744bfdeda0774993f2a  ./rtos/lichee/rtos-components/aw/multi_console/shell.c
 93fadfb2275bb50a8bdd182e4388d3aa528adb25397f5f2004c5b4fe0aa2a31b  ./skills/serial-agent-daemon/SKILL.md
 c865ca2ad8e974dc61e0f49db50e4a5783945545923328149422eb3a4ee0fec3  ./skills/system-sdk-ai-default/SKILL.md
 e91a326933cba4e24cc2fe2a06c6ca67014b24d6bcacd03c993840bd64e4a764  ./skills/t153-c906-heterogeneous-dev/SKILL.md

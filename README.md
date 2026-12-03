@@ -12,7 +12,8 @@
 - 板载音频上电默认配置、三路 LED 控制与流水灯启动模式；
 - USB1 Host、双 4G 相关用户态软件包、G2D/LVGL 加速和 64 MiB CMA；
 - 4G 软件栈所需的 8 个 Buildroot 源码归档，可在无法访问 GitHub 等站点时离线命中；
-- Linux MIPI DSI 显示配置。U-Boot 显示驱动配置保留，但启动 Logo 默认关闭。
+- Linux MIPI DSI 显示与触摸配置（`lv_drv_conf.h` 默认 `/dev/input/event1`）。U-Boot 显示驱动配置保留，但启动 Logo 默认关闭；
+- A7 Linux + RISC-V E907 异构 AMP Shell 开箱支持：启用 `BR2_PACKAGE_AMP_SHELL=y`，包含 `amp_shell` 运行时 Auto-Free / 标准 RPMsg IOCTL 自动回退、E907 `multi_console/shell.c` 多分段输出循环修复、板端 `omnigate-amp` 工具与对应验证版 `amp_rv0.bin`。
 
 ## 硬件概览
 
@@ -112,7 +113,7 @@ t153mx-ominigate-v1/
 /path/to/T153MX-Tina5SDK_OmniGate/scripts/verify_offline_sources.sh /path/to/TinaSDK
 ```
 
-这里保证的是本方案新增的八个 4G 源码包可离线使用；如果客户的基础 SDK 本身缺少其他通用依赖缓存，Buildroot 仍可能为那些非 4G 新增项发起下载。
+这里保证的是本方案新增的八个 4G 源码包可离线使用；如果基础 SDK 本身缺少其他通用依赖缓存，Buildroot 仍可能为那些非 4G 新增项发起下载。
 
 ### 3. （可选）清理已被替换的旧固件
 
@@ -133,9 +134,15 @@ cat /path/to/t153mx-ominigate-v1/meta/delete_list.txt
 ```sh
 # 在 SDK 根目录
 source build/envsetup.sh
-lunch t153_omnigate_mmc-buildroot
+./build.sh config   # 依次选择 linux -> buildroot -> t153 -> omnigate -> default -> linux-5.10-origin
 ./build.sh
 ./build.sh pack
+```
+
+若仅修改 E907 RTOS 或 Buildroot 配置，可增量编译并重新打包：
+
+```sh
+./build.sh rtos && ./build.sh rootfs && ./build.sh pack
 ```
 
 烧录建议使用本仓库自带的 OpenixCLI：

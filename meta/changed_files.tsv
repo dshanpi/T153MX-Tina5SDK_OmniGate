@@ -45,6 +45,7 @@ SYNC	device/config/chips/t153/configs/omnigate/buildroot/overlay/etc/network/int
 SYNC	device/config/chips/t153/configs/omnigate/buildroot/overlay/etc/udev/rules.d/99-tfcard-hotplug.rules
 SYNC	device/config/chips/t153/configs/omnigate/buildroot/overlay/usr/bin/bt-speaker
 SYNC	device/config/chips/t153/configs/omnigate/buildroot/overlay/usr/bin/ledctl
+SYNC	device/config/chips/t153/configs/omnigate/buildroot/overlay/usr/bin/omnigate-amp
 SYNC	device/config/chips/t153/configs/omnigate/buildroot/overlay/usr/bin/tfcard-hotplug
 SYNC	device/config/chips/t153/configs/omnigate/buildroot/swupdate/sw-description-ab-emmc
 SYNC	device/config/chips/t153/configs/omnigate/buildroot/swupdate/sw-subimgs-ab-emmc.cfg
@@ -67,12 +68,15 @@ SYNC	device/config/chips/t153/configs/omnigate/linux-5.10-rt/buildroot_linux_def
 SYNC	device/config/chips/t153/configs/omnigate/sys_config.fex
 SYNC	device/config/chips/t153/configs/omnigate/sys_partition.fex
 SYNC	device/config/chips/t153/configs/omnigate/uboot-board.dts
+SYNC	platform/allwinner/system/amp_shell/files/rawdev/rpmsg.c
 SYNC	platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/aic_userconfig_8800d80.txt
 SYNC	platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/fmacfw_8800d80_u02.bin
 SYNC	platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/fw_adid_8800d80_u02.bin
 SYNC	platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/fw_patch_8800d80_u02.bin
 SYNC	platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/fw_patch_table_8800d80_u02.bin
 SYNC	platform/allwinner/wireless/firmware/aic8800/sdio/aic8800d80/lmacfw_rf_8800d80_u02.bin
+SYNC	platform/thirdparty/gui/lvgl-8/lv_examples/src/lv_drv_conf.h
+SYNC	rtos/lichee/rtos-components/aw/multi_console/shell.c
 PKG	skills/serial-agent-daemon/SKILL.md
 PKG	skills/system-sdk-ai-default/SKILL.md
 PKG	skills/t153-c906-heterogeneous-dev/SKILL.md

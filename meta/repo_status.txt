@@ -1,4 +1,4 @@
-# Generated 2026-08-17 from /home/ubuntu/T153_Tina5SDK-V1
+# Generated 2026-12-03 from /home/ubuntu/T153_Tina5SDK-V1
 # repo launcher is incompatible with host Python 3.12; status collected per project with git.
 project brandy/brandy-2.0/u-boot-bsp/
  M configs/sun8iw22p1_t153_bga_mmc_defconfig
@@ -27,19 +27,15 @@ project bsp/
 project buildroot/buildroot-202205/
  M configs/sun8iw22p1_t153_mmc_defconfig
  M package/bluez-alsa/bluez-alsa.mk
-?? dl/jimtcl/jimtcl-0.81.tar.gz
-?? dl/libmbim/libmbim-1.26.2.tar.gz
-?? dl/libqmi/libqmi-1.30.4.tar.gz
-?? dl/libubox/git.readme
-?? dl/libubox/git/
-?? dl/libubox/libubox-d716ac4bc4236031d4c3cc1ed362b502e20e3787-br1.tar.gz
-?? dl/modem-manager/ModemManager-1.18.6.tar.xz
-?? dl/pppd/pppd-2.4.9.tar.gz
-?? dl/uqmi/git.readme
-?? dl/uqmi/git/
-?? dl/uqmi/uqmi-0a19b5b77140465c29e2afa7d611fe93abc9672f-br1.tar.gz
-?? dl/usb_modeswitch/usb-modeswitch-2.6.1.tar.bz2
-?? dl/usb_modeswitch_data/usb-modeswitch-data-20191128.tar.bz2
+?? dl/jimtcl/
+?? dl/libmbim/
+?? dl/libqmi/
+?? dl/libubox/
+?? dl/modem-manager/
+?? dl/pppd/
+?? dl/uqmi/
+?? dl/usb_modeswitch/
+?? dl/usb_modeswitch_data/
 project device/config/chips/t153/
  M bin/amp_rv0.bin
  M boot-resource/boot-resource/bootlogo.bmp
@@ -47,53 +43,9 @@ project device/config/chips/t153/
 ?? bin/u-boot-nodtb.fex
 ?? boot-resource/boot-resource/bootlogo.bmp.before-1024x768-fix.bak
 ?? boot-resource/boot-resource/bootlogo.bmp.before-centered-enlarge.bak
-?? configs/omnigate/BoardConfig.mk
-?? configs/omnigate/board.dts.bak-20260816-230350
-?? configs/omnigate/buildroot/BoardConfig.mk
-?? configs/omnigate/buildroot/env.cfg
-?? configs/omnigate/buildroot/overlay/etc/asound.conf
-?? configs/omnigate/buildroot/overlay/etc/bluetooth/bt-speaker.conf
-?? configs/omnigate/buildroot/overlay/etc/default/can
-?? configs/omnigate/buildroot/overlay/etc/default/ledctl
-?? configs/omnigate/buildroot/overlay/etc/init.d/S21tfcard-hotplug
-?? configs/omnigate/buildroot/overlay/etc/init.d/S35audio
-?? configs/omnigate/buildroot/overlay/etc/init.d/S40network
-?? configs/omnigate/buildroot/overlay/etc/init.d/S42can
-?? configs/omnigate/buildroot/overlay/etc/init.d/S45aic8800-bluetooth
-?? configs/omnigate/buildroot/overlay/etc/init.d/S47ledctl
-?? configs/omnigate/buildroot/overlay/etc/init.d/S50adb_start
-?? configs/omnigate/buildroot/overlay/etc/network/interfaces
-?? configs/omnigate/buildroot/overlay/etc/udev/rules.d/99-tfcard-hotplug.rules
-?? configs/omnigate/buildroot/overlay/usr/bin/bt-speaker
-?? configs/omnigate/buildroot/overlay/usr/bin/ledctl
-?? configs/omnigate/buildroot/overlay/usr/bin/tfcard-hotplug
-?? configs/omnigate/buildroot/swupdate/sw-description-ab-emmc
-?? configs/omnigate/buildroot/swupdate/sw-subimgs-ab-emmc.cfg
-?? configs/omnigate/buildroot/sys_partition.fex
-?? configs/omnigate/dtbo/dtboimg.cfg
-?? configs/omnigate/dtbo/dtco
-?? configs/omnigate/dtbo/mkdtimg
-?? configs/omnigate/dtbo/sunxi_board0.dts
-?? configs/omnigate/dtbo/sunxi_board1.dts
-?? configs/omnigate/dtbo/sunxi_board2.dts
-?? configs/omnigate/linux-5.10-origin/board.dts
-?? configs/omnigate/linux-5.10-origin/board.dts.bak-20260816-230519
-?? configs/omnigate/linux-5.10-origin/board.dts.before-seamless-node.bak
-?? configs/omnigate/linux-5.10-origin/board.dts.orig
-?? configs/omnigate/linux-5.10-origin/bsp_defconfig
-?? configs/omnigate/linux-5.10-origin/buildroot_linux_defconfig
-?? configs/omnigate/linux-5.10-rt/board.dts
-?? configs/omnigate/linux-5.10-rt/bsp_defconfig
-?? configs/omnigate/linux-5.10-rt/buildroot_linux_defconfig
-?? configs/omnigate/sys_config.fex
-?? configs/omnigate/sys_partition.fex
-?? configs/omnigate/uboot-board.dts
-?? configs/omnigate/uboot-board.dts.before-dsi-hfp-fix.bak
-?? configs/omnigate/uboot-board.dts.before-linux-timing-sync.bak
-?? configs/omnigate/uboot-board.dts.before-no-kernel-handoff.bak
-?? configs/omnigate/uboot-board.dts.before-seamless-handoff-restore.bak
-?? configs/omnigate/uboot-board.dts.before-seamless-timing-match.bak
-?? configs/omnigate/uboot-board.dts.before-uboot-logo.bak
+?? configs/omnigate/
+project platform/allwinner/system/amp_shell/
+ M files/rawdev/rpmsg.c
 project platform/allwinner/wireless/firmware/
  M aic8800/sdio/aic8800d80/fmacfw_8800d80_u02.bin
  M aic8800/sdio/aic8800d80/fw_patch_8800d80_u02.bin
@@ -102,3 +54,5 @@ project platform/allwinner/wireless/firmware/
 ?? aic8800/sdio/aic8800d80/aic_userconfig_8800d80.txt
 project platform/thirdparty/gui/lvgl-8/
  M lv_examples/src/lv_drv_conf.h
+project rtos/lichee/rtos-components/
+ M aw/multi_console/shell.c
